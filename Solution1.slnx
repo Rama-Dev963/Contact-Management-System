@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
-  <Project Path="Entities/Entities.csproj" />
-  <Project Path="FrontEnd/FrontEnd.csproj" />
-  <Project Path="ServiceLogicLayer/ServiceLogicLayer.csproj" />
-</Solution>
