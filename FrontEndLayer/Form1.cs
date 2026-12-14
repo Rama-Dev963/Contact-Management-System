@@ -37,7 +37,7 @@ namespace FrontEnd
             contact.LastName = textBox2.Text;
             contact.Number = textBox3.Text;
 
-            if (string.IsNullOrWhiteSpace(textBox1.Text) ||string.IsNullOrWhiteSpace(textBox3.Text))
+            if (string.IsNullOrWhiteSpace(textBox1.Text) || string.IsNullOrWhiteSpace(textBox3.Text))
             {
                 MessageBox.Show("Please fill in the required fields.");
                 return;
@@ -66,7 +66,7 @@ namespace FrontEnd
             //- e.RowIndex يعطينا رقم الصف الذي ضغط عليه المستخدم.
             //-أول صف رقمه 0، والثاني 1، وهكذا.
             //- إذا كانت قيمته أقل من صفر، يعني الضغط لم يكن على صف بيانات، فنوقف الدالة باستخدام return.
-            
+
             if (e.RowIndex < 0)
                 return;
 
@@ -151,5 +151,18 @@ namespace FrontEnd
             if (contacts.Count == 0)
                 MessageBox.Show("No search results found =(");
         }
+        private void textBox4_TextChanged(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(textBox4.Text))
+            {
+                LoadContacts();
+            }
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }
+
